@@ -14,12 +14,12 @@ html {
   width: 5px;
 }
 ::-webkit-scrollbar-track {
-  background: #eeebe4;
+  background: #e8e1d3;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.12);
+  background: rgba(60, 56, 54, 0.2);
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(0, 0, 0, 0.2);
+  background: rgba(60, 56, 54, 0.35);
 }
